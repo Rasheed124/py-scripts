@@ -1,39 +1,43 @@
 
+# Virtual Environment
+.venv/
+venv/
+env/
+
 # Python cache files
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Django files
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
 
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Django local files
-db.sqlite3
-db.sqlite3-journal
-media/
-staticfiles/
+# IDE and editor files
+.vscode/
+.idea/
 
-# Testing and coverage
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and coverage files
 .coverage
 htmlcov/
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
 
-# IDE and editor
-.idea/
-.vscode/
+# Build files
+build/
+dist/
+*.egg-info/
 
-# Operating system
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# Jupyter Notebook
+.ipynb_checkpoints/
